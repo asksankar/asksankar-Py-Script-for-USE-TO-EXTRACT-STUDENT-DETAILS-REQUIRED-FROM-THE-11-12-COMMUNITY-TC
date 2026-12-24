@@ -10,7 +10,7 @@ ENJOY
 DEPENDENCIES ARE LISTED BELOW 
 **1. Required Python Libraries (Install via pip)
 Open Windows Command Prompt and run this single command using your Python 3.14 interpreter to install all required third-party packages:
-"C:\Users\GANDHIMATHI 3\AppData\Local\Python\pythoncore-3.14-64\python.exe" -m pip install pymupdf pillow pytesseract python-docx pandas openpyxl
+"C:\Users\XXXXXXXX \AppData\Local\Python\pythoncore-3.14-64\python.exe" -m pip install pymupdf pillow pytesseract python-docx pandas openpyxl
 (Alternative: If Python is already added to your Windows System PATH, you can simply run pip install pymupdf pillow pytesseract python-docx pandas openpyxl).
 Package Name	Import in Script	Purpose
 pymupdf	import fitz	Reads digital PDF text and renders scanned PDF pages at 250 DPI
@@ -21,7 +21,7 @@ pandas	import pandas as pd	Organizes all extracted student rows into the 27-colu
 openpyxl	(Used by pandas.to_excel)	Writes the final .xlsx Excel workbook
 2. Optional Windows Package (For Legacy .doc Files)
 If any student folder contains legacy .doc files (Word 97–2003 format) and Microsoft Word is installed on your PC, install pywin32:
-"C:\Users\GANDHIMATHI 3\AppData\Local\Python\pythoncore-3.14-64\python.exe" -m pip install pywin32
+"C:\Users\XXXXXXXXXXXX\AppData\Local\Python\pythoncore-3.14-64\python.exe" -m pip install pywin32
 (If you only process .pdf, .jpg, .jpeg, .png, or .docx files, you can skip pywin32).
 3. External System Requirement & Script Line Check
 •	Tesseract-OCR Engine: Must be installed on Windows at C:\Program Files\Tesseract-OCR\tesseract.exe.
